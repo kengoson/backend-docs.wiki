@@ -43,6 +43,8 @@ gcloud config configurations activate kengo-test
 ```
 
 # Providing required env vars
+Use the following as your .env template.
+
 ``` Shell
 ########################
 # Postgres Credentials #
@@ -67,6 +69,7 @@ aws_ses_region=""
 ########################
 
 # Allows the backend to generate signed urls for file upload
+# Required for local development only
 GOOGLE_APPLICATION_CREDENTIALS=""
 
 # Where the files will be uploaded to
