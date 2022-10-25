@@ -1,1 +1,15 @@
-Pending...
+### Change volume setting in compose.dev.yml to your corresponding directory
+
+```
+volumes:
+    - ./:/code/
+```
+
+Everything should be mounted/put into /code/ directory inside container.
+You can use `ls -la` in docker container to see if the files have been put into that directory.
+
+### Launch application with docker compose
+```
+docker compose -f compose.dev.yml --env-file .env up -d
+```
+
