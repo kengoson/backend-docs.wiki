@@ -57,8 +57,14 @@ docker compose -f compose.dev.yml up -d
 
 ### Footnote
 
-If you are using the backend docker image and want to connect to it, change the NEXT_PUBLIC_API_HOST setting in .env/.env.local file to `backend` so that your frontend can link to backend container.
+If you are using the backend docker image and want to connect to it, change the NEXT_PUBLIC_API_HOST setting in .env/.env.local file to `http://localhost:backend_port` so that your frontend container can link to backend container.
 
+port 80:
 ```
-NEXT_PUBLIC_API_HOST=backend
+NEXT_PUBLIC_API_HOST=http://localhost
+```
+
+port 8080:
+```
+NEXT_PUBLIC_API_HOST=http://localhost:8080
 ```
