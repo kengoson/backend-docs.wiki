@@ -15,6 +15,7 @@ proposed route /workorder/event/create_quotation
 ##### Expected input format
 ```json
 {
+    "vendor_org_id": 1028,         // organization ID of the vendor
     "quote": "2000.00",         // amount in USD
     "time_estimate": "48"       // estimated required duration to complete work
 }
