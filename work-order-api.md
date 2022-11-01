@@ -64,6 +64,8 @@ Choosing a quotation implicitly selects a vendor.
 
 Only accepted from property manager or owner/landlord
 
+proposed route /workorder/event/make_selection
+
 ##### Expected input
 ```json
 {
@@ -87,6 +89,8 @@ Only accepted from property manager or owner/landlord
 Indicates when task is scheduled to begin and/or when the tenant should be present for the work to proceed.
 
 Only accepted from chosen vendor or tenant
+
+proposed route /workorder/event/set_appointment_time
 
 ##### Expected input
 ```json
@@ -113,6 +117,8 @@ Indicates that work could not start on schedule and another time must be agreed 
 
 Can only be done by chosen vendor or tenant
 
+proposed route /workorder/event/reschedule
+
 ##### Expected input
 ```json
 {
@@ -137,6 +143,8 @@ Can only be done by chosen vendor or tenant
 
 # Work completion report
  Can only be entered by chosen vendor
+
+proposed route /workorder/event/submit_completion_report
 
 ##### Expected input
 ```json
