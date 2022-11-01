@@ -5,6 +5,26 @@ Lists all events in chronological order
 
 Returns a of mixed format documents
 
+Sample output
+```json
+[
+{
+  "id": "abc",                    // a server assigned id that uniquely identifies this quotation, used for vendor/quotation selection
+  "vendor_org": {vendor org data},
+  "type": "quotation",
+  "quote": "1850.00",             // amount in USD
+  "time_estimate": "36",          // estimated required duration to complete work
+  "created_at": timestamp
+},
+{
+  "type": "quote_selection",
+  "approved_by": user_id,
+  "selected_quotation": "abc",
+  "created_at": timestamp
+},
+...
+]
+```
 
 # Adding a quotation
 Entered by vendors to indicate the cost and duration required to complete the work.
