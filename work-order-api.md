@@ -5,25 +5,47 @@ Lists all events in chronological order
 
 Returns a of mixed format documents
 
-Sample output
+##### Sample output
 ```json
-[
 {
-  "id": "abc",                    // a server assigned id that uniquely identifies this quotation, used for vendor/quotation selection
-  "vendor_org": {vendor org data},
-  "type": "quotation",
-  "quote": "1850.00",             // amount in USD
-  "time_estimate": "36",          // estimated required duration to complete work
-  "created_at": timestamp
-},
-{
-  "type": "quote_selection",
-  "approved_by": user_id,
-  "selected_quotation": "abc",
-  "created_at": timestamp
-},
-...
-]
+  "events": [
+    {
+      "type": "quotation",
+      "quote": 777,
+      "time_estimate": 1945,
+     ...
+      "vendor_org": {
+        "id": 1,
+        "updated_at": "2022-11-17T08:44:07.535996+00:00",
+        "created_at": "2022-11-17T08:44:07.520746+00:00",
+        "personal_org_user_id": 1
+      }
+    }
+    ...
+  ],
+  "workorder": {
+    "id": 6,
+    "selected_quotation_id": null,
+    "data": {},
+    "updated_at": "2022-11-21T06:37:46.527750+00:00",
+    "unit_id": 3,
+    ...
+    "participants": {
+      "tenant": {
+        "id": 1,
+        "data": {},
+        ...
+        "refreshed_at": null
+      },
+      "property_mgr": {
+        "id": 1,
+        "data": {},
+        ...
+        "refreshed_at": null
+      }
+    }
+  }
+}
 ```
 
 # Adding a quotation
