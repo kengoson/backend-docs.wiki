@@ -183,3 +183,12 @@ proposed route /workorder/event/submit_completion_report
   "files": {attached files reported by file api}
 }
 ```
+
+# List of event types
+
+|event type slug|related routes|description|
+| :------------: | :------------: | :------------: |
+|quotation|/workorder/event/create_quotation|A quotation event|
+|quote_selection|/workorder/event/make_selection|A quote selection event|
+|scheduled_time|/workorder/event/set_appointment_time|A time scheduling event|
+|reschedule|/workorder/event/reschedule|A time rescheduling event|
