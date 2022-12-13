@@ -25,7 +25,8 @@ We should probably also add a pre-push hook to run all the unit tests.
 # Setup postgresql
 ```
 brew install postgresql
-initdb --locale=C -E UTF8 /usr/local/var/postgresql
+#initdb --locale=C -E UTF8 /usr/local/var/postgresql
+brew services restart postgresql@14
 createdb kengo
 ```
 
